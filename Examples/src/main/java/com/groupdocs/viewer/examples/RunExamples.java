@@ -11,6 +11,7 @@ import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_cad_drawings.*;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_email_messages.AdjustPageSize;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_email_messages.DateTimeFormatAndTimeZoneOffset;
+import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_email_messages.GetMailMessageInfo;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_email_messages.RenameEmailFields;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_image_files.*;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_ms_project_documents.AdjustTimeUnit;
@@ -21,9 +22,12 @@ import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_outlook_data_files.LimitCountOfItemsToRender;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_outlook_data_files.RenderOutlookDataFileFolder;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_pdf_documents.*;
+import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_presentation_documents.RenderToPureHtml;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_presentation_documents.RenderingFodp;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_spreadsheets.*;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_text_documents.RenderingTxt;
+import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_web_documents.RenderWebWithMargins;
+import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_web_documents.RenderWebWithPageSize;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_web_documents.RenderingChmFiles;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_web_documents.RenderingHtmlWithUserDefinedMargins;
 import com.groupdocs.viewer.examples.advanced_usage.rendering.rendering_options_by_document_type.rendering_word_processing_documents.RenderTrackedChanges;
@@ -75,36 +79,36 @@ public class RunExamples {
         Locale.setDefault(Locale.US);
 
         // region Quick Start
-        run("SetLicenseFromFile", SetLicenseFromFile::run);
+        //run("SetLicenseFromFile", SetLicenseFromFile::run);
 //        run("SetLicenseFromStream", SetLicenseFromStream::run);
 //        run("SetLicenseFromUrl", SetLicenseFromUrl::run);
 //        run("SetMeteredLicense", SetMeteredLicense::run);
-        run("HelloWorld", HelloWorld::run);
+        //run("HelloWorld", HelloWorld::run);
 
         // endregion
 
         // region Basic Usage
 
-        run("GetSupportedFileFormats", GetSupportedFileFormats::run);
-        run("GetViewInfo", GetViewInfo::run);
-        run("CheckFileIsEncrypted", CheckFileIsEncrypted::run);
+        //run("GetSupportedFileFormats", GetSupportedFileFormats::run);
+        //run("GetViewInfo", GetViewInfo::run);
+        //run("CheckFileIsEncrypted", CheckFileIsEncrypted::run);
 
         // region Processing attachments
 
-       run("RetrieveAndPrintDocumentAttachments", RetrieveAndPrintDocumentAttachments::run);
-       run("RetrieveAndSaveDocumentAttachments", RetrieveAndSaveDocumentAttachments::run);
-       run("RenderDocumentAttachments", RenderDocumentAttachments::run);
+       //run("RetrieveAndPrintDocumentAttachments", RetrieveAndPrintDocumentAttachments::run);
+       //run("RetrieveAndSaveDocumentAttachments", RetrieveAndSaveDocumentAttachments::run);
+       //run("RenderDocumentAttachments", RenderDocumentAttachments::run);
 
         // endregion
 
         // region Render document to HTML
 
-        run("RenderToHtmlWithEmbeddedResources", RenderToHtmlWithEmbeddedResources::run);
-        run("RenderToHtmlWithExternalResources", RenderToHtmlWithExternalResources::run);
+        //run("RenderToHtmlWithEmbeddedResources", RenderToHtmlWithEmbeddedResources::run);
+        //run("RenderToHtmlWithExternalResources", RenderToHtmlWithExternalResources::run);
 
-        run("ExcludingFontsFromOutputHtml", ExcludingFontsFromOutputHtml::run);
-        run("MinifyHtmlDocument", MinifyHtmlDocument::run);
-        run("RenderToResponsiveHtml", RenderToResponsiveHtml::run);
+        //run("ExcludingFontsFromOutputHtml", ExcludingFontsFromOutputHtml::run);
+        //run("MinifyHtmlDocument", MinifyHtmlDocument::run);
+        //run("RenderToResponsiveHtml", RenderToResponsiveHtml::run);
 
         // endregion
 
@@ -191,6 +195,7 @@ public class RunExamples {
         run("RenderingHpg", RenderingHpg::run);
         run("SetImageBackgroundColor", SetImageBackgroundColor::run);
         run("RenderingFodp", RenderingFodp::run);
+        run("RenderToPureHtml", RenderToPureHtml::run);
         run("RenderingIgs", RenderingIgs::run);
         run("RenderingNotes", RenderingNotes::run);
         run("RenderingFodgAndOdg", RenderingFodgAndOdg::run);
@@ -202,6 +207,7 @@ public class RunExamples {
         run("AdjustPageSize", AdjustPageSize::run);
         run("RenameEmailFields", RenameEmailFields::run);
         run("DateTimeFormatAndTimeZoneOffset", DateTimeFormatAndTimeZoneOffset::run);
+        run("GetMailMessageInfo", GetMailMessageInfo::run);
 
         // endregion
 
@@ -221,6 +227,7 @@ public class RunExamples {
         run("GetViewInfoForPdfDocument", GetViewInfoForPdfDocument::run);
         run("AdjustImageQuality", AdjustImageQuality::run);
         run("EnableLayeredRendering", EnableLayeredRendering::run);
+        run("CreateHtmlWithFluidLayout", CreateHtmlWithFluidLayout::run);
         run("RenderOriginalPageSize", RenderOriginalPageSize::run);
         run("DisableTextSelection", DisableTextSelection::run);
         run("DisableFontLicenseVerifications", DisableFontLicenseVerifications::run);
@@ -251,6 +258,7 @@ public class RunExamples {
         run("RenderingNumbers", RenderingNumbers::run);
         run("RenderingXmlSpreadSheetML", RenderingXmlSpreadSheetML::run);
         run("RenderingByPageBreaks", RenderingByPageBreaks::run);
+        run("SetWorksheetMargins", SetWorksheetMargins::run);
 
         // endregion
 
@@ -263,6 +271,8 @@ public class RunExamples {
         // region Rendering Web documents
 
         run("RenderingHtmlWithUserDefinedMargins", RenderingHtmlWithUserDefinedMargins::run);
+        run("RenderWebWithMargins", RenderWebWithMargins::run);
+        run("RenderWebWithPageSize", RenderWebWithPageSize::run);
         run("RenderingChmFiles", RenderingChmFiles::run);
 
         // endregion

@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "com.groupdocs.ui"
-version = "26.9"
+version = "26.12"
 
 repositories {
     google()

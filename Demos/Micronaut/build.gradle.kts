@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "com.groupdocs.ui.viewer.micronaut"
-version = "26.9"
+version = "26.12"
 
 val kotlinVersion = project.properties["kotlinVersion"]
 repositories {

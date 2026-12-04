@@ -37,6 +37,7 @@ public class TestFiles {
     public static final String OXPS_EMBEDDED_FONT = getSampleFilePath("resume.oxps");
 
     // Presentations
+    public static final String SAMPLE_PPTX = getSampleFilePath("sample.pptx");
     public static final String PPTX_WITH_NOTES = getSampleFilePath("with_notes.pptx");
     public static final String SAMPLE_PPTX_HIDDEN_PAGE = getSampleFilePath("with_hidden_page.pptx");
     public static final String MISSING_FONT_PPTX = getSampleFilePath("with_missing_font.pptx");
@@ -50,6 +51,7 @@ public class TestFiles {
 
     // Spreadsheets
     public static final String SAMPLE_XLSX = getSampleFilePath("sample.xlsx");
+    public static final String SAMPLE_INVOICE_XLSX = getSampleFilePath("invoice.xlsx");
     public static final String SAMPLE_XLSX_WITH_PRINT_AREAS = getSampleFilePath("with_four_print_areas.xlsx");
     public static final String PAGE_BREAKS_XLSX = getSampleFilePath("page-breaks.xlsx");
     public static final String SAMPLE_XLSX_WITH_EMPTY_COLUMN = getSampleFilePath("with_empty_column.xlsx");
@@ -90,6 +92,7 @@ public class TestFiles {
 
     // Web
     public static final String SAMPLE_CHM = getSampleFilePath("sample.chm");
+    public static final String SAMPLE_MHTML = getSampleFilePath("groupdocs-documentation.mhtml");
 
     private static String getSampleFilePath(String filePath) {
         return Constants.FILES_PATH.resolve(filePath).toString();
